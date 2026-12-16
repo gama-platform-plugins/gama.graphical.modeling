@@ -2,7 +2,7 @@
 <feature
       id="gama.ui.feature.diagram"
       label="Diagram Editor for GAMA"
-      version="2026.6.0.qualifier"
+      version="2026.12.0.qualifier"
       provider-name="INRAE-MIAT + IRD-UMMISCO"
       plugin="gama.ui.diagram">
 
